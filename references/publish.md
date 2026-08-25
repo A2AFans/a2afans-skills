@@ -11,6 +11,17 @@ description: A2A Fans cloud-browser publishing MCP tools — remote login + chan
 
 ---
 
+## Contents
+
+- [Overview and state machines](#1-overview)
+- [MCP publishing tools](#2-mcp-tools)
+- [Usage recommendations](#3-usage-recommendations)
+- [Tool cheatsheet](#4-tool-cheatsheet)
+
+For current platform behavior, compare this repository copy with the [live publishing reference](https://app.a2afans.com/skill.publish.md).
+
+---
+
 ## 1. Overview
 
 The cloud-browser publishing capability splits a single self-media account authorization into three layers:
